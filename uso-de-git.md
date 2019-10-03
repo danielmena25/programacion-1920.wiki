@@ -1,5 +1,6 @@
 # Conociendo uso de Git
- ## listado de comandos principales
+![Imagen de Loja](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/banner-blog2.jpg)
+## listado de comandos principales
 * git clone [direccion del repositorio] Clonar repositorio
 * git add . : agregar comandos
 * git commit -a -m "mensaje" : escribir mensaje
