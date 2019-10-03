@@ -1,1 +1,1 @@
-Consulta
+# Paradigmas de programación 
