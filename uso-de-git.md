@@ -8,4 +8,4 @@
 * git status : listar los archivos del proyecto 
 * git pull [actualizar cambios que esta en el servidor]
 
-<img src="https://raw.githubusercontent.com/danielmena25/programacion-1920/master/banner-blog2.jpg" width="75">
+<img src="https://raw.githubusercontent.com/danielmena25/programacion-1920/master/banner-blog2.jpg" width="90">
