@@ -14,4 +14,4 @@
 * git push : subir a la nube
 * git status : listar los archivos del proyecto
 * git pull [actualizar cambios que esta en el servidor]
-<img src="" width="200">
+<img src="https://raw.githubusercontent.com/danielmena25/programacion-1920/master/Paradigma-de-programacion.jpg" width="200">
