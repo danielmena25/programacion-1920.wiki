@@ -14,4 +14,7 @@
 * git push : subir a la nube
 * git status : listar los archivos del proyecto
 * git pull [actualizar cambios que esta en el servidor]
+### Bibliografia
+https://www.4rsoluciones.com/blog/que-son-los-paradigmas-de-programacion-2/
 <img src="https://raw.githubusercontent.com/danielmena25/programacion-1920/master/Paradigma-de-programacion.jpg" width="200">
+
