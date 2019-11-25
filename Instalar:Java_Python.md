@@ -15,3 +15,9 @@ Seguimos los siguientes pasos:
 # Instalar Python
 Seguimos los siguientes pasos:
 1. Entramos al link para poder descargarlo y elegimos el que sea compatible con nuestro sistema operativo
+![INSTALAR PYTHON 1](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/INSTALAR%20PYTHON%201.PNG)
+2. Abrimos y ejecutamos python para que comienze la instalación
+![INSTALAR PYTHON 2](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/INSTALAR%20PYTHON%202.PNG)
+3. Al final nos saldrá un mensaje que se a instalado correctamente
+![INSTALAR PYTHON 3](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/INSTALAR%20PYTHON%203.PNG)
+# GRACIAS 
