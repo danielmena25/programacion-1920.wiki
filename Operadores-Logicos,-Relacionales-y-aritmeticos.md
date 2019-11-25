@@ -63,4 +63,56 @@ True
 1 != 1
 
 False
+# Operador <
+El operador < evalúa si el valor del lado izquierdo es menor que el valor del lado derecho. Ejemplo:
+
+7 < 8
+
+True
+# Operador >
+El operador > evalúa si el valor del lado izquierdo es mayor que el valor del lado derecho. Ejemplo:
+
+5 > 9
+
+False
+# Operador <=
+El operador <= evalúa si el valor del lado izquierdo es menor o igual que el valor del lado derecho. Ejemplo:
+
+7 <= 3
+
+False
+# Operador >=
+El operador >= evalúa si el valor del lado izquierdo es mayor o igual que el valor del lado derecho. Ejemplo:
+
+4 >= 4
+
+True
+# Operadores Aritméticos.
+Las cuatro operaciones fundamentales de la aritmética son la suma, la resta, la división y la multiplicación.
+
+Al hacer operaciones en las que intervienen números enteros y decimales, el resultado es siempre decimal. En el caso de que el resultado no tenga parte decimal, Python escribe 0 como parte decimal para indicar que el resultado es un número decimal:
+
+>> 6.2 * 4 = 24.8 4.2 * 4 = 16.8
+
+Al sumar, restar o multiplicar números enteros, su resultado sera de igual forma un número entero.
+
+>> 5 + 5 = 10 7 - 2 = 5 4 * 5 = 20
+
+Al dividir números enteros, el resultado es siempre decimal, aunque sea un número entero. Cuando Python escribe un número decimal, lo escribe siempre con parte decimal, aunque se anula.
+
+>> 10 / 5 = 2.0
+
+>> 12 / 5 = 2.4
+
+Dividir por cero genera un error:
+
+>> 7 / 0
+
+Traceback (most recent call last):
+
+File "<pyshell#22>", line 1, in
+
+Cuando aparecen varia operaciones en una sola ecuación, Python aplica la regla de prioridad de operaciones, primero realiza las multiplicaciones, luego las divisiones, seguido las sumas y finalmente las restas.
+
+>> 4 + 2 * 6 + 3 = 19 10 + 8 / 4 - 7 = 5
 
