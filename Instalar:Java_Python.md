@@ -9,8 +9,10 @@ Seguimos los siguientes pasos:
 4. Seleccionamos el lugar donde queremos que se instale Java
 ![INSTALAR JAVA 4](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/INSTALAR%20JAVA%204.PNG)
 5. Comenzara la ultima descarga
+
 ![INSTALAR JAVA 5](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/INSTALAR%20JAVA%205.PNG)
 6. Nos saldrá que la instalación se completo con éxito.
+
 ![INSTALAR JAVA 6](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/INSTALAR%20JAVA%206.PNG)
 # Instalar Python
 Seguimos los siguientes pasos:
