@@ -19,3 +19,9 @@ En python todo objeto tiene un valor booleano, los siguientes elementos se eval�
 Los operadores <, <=, >, >=, == y != comparan el valor de dos objetos y retornan True o False.
 
 La comparación depende del tipo de los objetos.
+# Evaluación de las operaciones lógicas.
+La evaluación de una expresión al utilizar los operadores "and" u "or" sigue las reglas siguientes:
+
+* "and" y "or" evalúan una expresión de izquierda a derecha.
+* La operación "and" retorna el último en ser evaluado si el valor es "True" en caso de ser "False" va primero.
+* "or" retorna el primer valor que sea "True". Si todos son "False", retorna el último.
