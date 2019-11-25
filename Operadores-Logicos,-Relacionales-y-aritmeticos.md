@@ -38,6 +38,7 @@ La evaluación de una expresión al utilizar los operadores "and" u "or" sigue l
 
 # Operadores Binarios.
 Los operadores binarios son empleados para comparar números enteros en su representación binaria.
+
 ![Operaciones binarios ](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/operadores_binarios_java.png)
 # Orden de evaluación.
 Muestra el orden de evaluación de los operadores desde los primeros en evaluarse hasta los últimos.
