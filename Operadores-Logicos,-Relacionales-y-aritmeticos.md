@@ -14,3 +14,8 @@ En python todo objeto tiene un valor booleano, los siguientes elementos se eval�
 * Colecciones vacías (cadenas, tuplas, listas y diccionarios - "",(),[])
 * Instancias de clases que contengan un método especial nonzero().
 * Instancias de clases que implementen len() para retornar False o cero.
+
+# Operadores de comparación.
+Los operadores <, <=, >, >=, == y != comparan el valor de dos objetos y retornan True o False.
+
+La comparación depende del tipo de los objetos.
