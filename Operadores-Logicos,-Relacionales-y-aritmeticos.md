@@ -25,3 +25,16 @@ La evaluación de una expresión al utilizar los operadores "and" u "or" sigue l
 * "and" y "or" evalúan una expresión de izquierda a derecha.
 * La operación "and" retorna el último en ser evaluado si el valor es "True" en caso de ser "False" va primero.
 * "or" retorna el primer valor que sea "True". Si todos son "False", retorna el último.
+
+# Operadores de Pertenencia.
+"in" se evalúa como "True" se se encuentra un objeto en una determinada colección, "False" en caso contrario.
+
+"not in" es la negación del concepto anterior.
+
+# Operadores de identidad.
+"is" se evalúa como "True" si las referencias en ambos lados del operador apuntan al mismo objeto; "False" en caso contrario.
+
+"is not" es la negación de lo anterior.
+
+# Operadores Binarios.
+Los operadores binarios son empleados para comparar números enteros en su representación binaria.
