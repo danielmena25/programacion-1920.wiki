@@ -6,6 +6,7 @@ La palabra reservada "not" puede ser utilizada para invertir un valor booleano.
 >>not True 
 
 >>false 
+
 En python todo objeto tiene un valor booleano, los siguientes elementos se evalúan como False:
 * None
 * False
