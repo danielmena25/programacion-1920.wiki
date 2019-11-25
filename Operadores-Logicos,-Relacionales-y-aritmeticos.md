@@ -4,4 +4,5 @@ Una expresión booleana es una expresión lógica que se evalúa como verdadera 
 
 La palabra reservada "not" puede ser utilizada para invertir un valor booleano.
 >>not True 
+
 >>false 
