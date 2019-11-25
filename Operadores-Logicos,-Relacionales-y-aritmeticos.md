@@ -38,3 +38,29 @@ La evaluación de una expresión al utilizar los operadores "and" u "or" sigue l
 
 # Operadores Binarios.
 Los operadores binarios son empleados para comparar números enteros en su representación binaria.
+![Operaciones binarios ](https://raw.githubusercontent.com/danielmena25/programacion-1920/master/operadores_binarios_java.png)
+# Orden de evaluación.
+Muestra el orden de evaluación de los operadores desde los primeros en evaluarse hasta los últimos.
+# Operadores Relacionales.
+Los valores booleanos son el resultado de expresiones que utilizan operadores relacionales (Comparación entre valores).
+# Operador ==
+El operador == evalúa que los valores sean iguales para varios tipos de datos. Ejemplo:
+
+8 == 7
+
+False
+
+2 == 2
+
+True
+# Operador !=
+El operador != evalúa si los valores son distintos. Ejemplo:
+
+4 != 5
+
+True
+
+1 != 1
+
+False
+
